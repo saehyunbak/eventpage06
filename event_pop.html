@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="euc-kr" />
+		<title>문자의신</title>
+		<link rel="stylesheet" href="css/aos.css"> 
+		<script src="css/aos.js"></script>
+
+		<style type="text/css">
+			.eventPop{ width:1200px; position:relative;}
+			.event-wrap-sh{ width:550px; height:680px; background:url("img/event_pop_bg1.png") no-repeat; position:absolute; top:-45px; left:325px; box-shadow:0 2px 20px rgba(0, 0, 0, 0.35);}
+			.clear::after{ content:""; clear:both; display:block;}
+			.event-wrap-sh img, .event-wrap-sh a{ display:block; margin:0 auto}
+
+			.event-wrap-sh > div{ height:310px; overflow:hidden;}
+			.event-wrap-sh > div a{ width:24px; height:24px; position:relative; margin:15px 0; left:511px;}
+			.event-wrap-sh > div > img:last-child{ margin:0; position:relative; top:-188px; left:41px; animation:event-pop-tit 1s linear infinite normal;}
+@keyframes event-pop-tit{
+	0%{ top:-188px;}
+	50%{ top:-197px;}
+	100%{ top:-188px;}
+}
+			.event-wrap-sh > a{ width:320px; height:62px; margin-top:23px;}
+
+		</style>
+	</head>
+
+	<body>
+		<div class="eventPop">
+			<div class="event-wrap-sh">
+				<div>
+					<a href="javascript:void(0);"><img src="img/event_close.png" width="24" height="24" alt="닫기"></a>
+					<img src="img/event_pop_tit2.png" width="446" height="226" alt="마지막단가할인의기회::신규누구나첫결제할인이벤트" data-aos="fade-up">
+					<img src="img/event_pop_tit1.png" width="132" height="132" alt="-" data-aos="flip-left">
+				</div>
+				<img src="img/evetn_pop_price2.gif" width="550" height="260" alt="단문7.8원:장문25원:사진50원:팩스30원">
+				<a href="javascript:menu_link('join');"><img src="img/event_pop_join.png" width="320" height="62" alt="신규회원가입하기" data-aos="flip-down"></a>
+			</div>
+		</div>
+
+		<script> 
+			AOS.init(); 
+		</script>
+	</body>
+</html> 

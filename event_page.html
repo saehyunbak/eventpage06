@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="euc-kr" />
+		<title>문자의신</title>
+		<link rel="stylesheet" href="css/aos.css"> 
+		<script src="css/aos.js"></script>
+
+		<style type="text/css">
+			.event-wrap-sh{ width:1200px; margin:0 auto; background:url("img/event_page_bg.png") no-repeat;}
+			.clear::after{ content:""; clear:both; display:block;}
+			.event-wrap-sh img, .event-wrap-sh a{ display:block; margin:0 auto}
+
+			.event-wrap-sh > div{ height:635px; padding-top:110px; box-sizing:border-box; overflow:hidden;}
+			.event-wrap-sh > div img:nth-child(2){ position:relative; top:-353px; left:-322px; animation:event-pop-tit 1s linear infinite normal;}
+@keyframes event-pop-tit{
+	0%{ top:-353px;}
+	50%{ top:-365px;}
+	100%{ top:-353px;}
+}
+			.event-wrap-sh a{ width:720px; height:135px; margin:45px auto; overflow:hidden;}
+			.event-wrap-sh a:hover img{ position:relative; top:-135px;}
+
+		</style>
+	</head>
+
+	<body>
+		<div class="event-wrap-sh">
+			<div>
+				<img src="img/event_page_tit1.png" width="870" height="425" alt="마지막단가할인기회:신규누구나결제할인이벤트" data-aos="fade-up">
+				<img src="img/event_page_tit2.png" width="238" height="238" alt="-" data-aos="flip-left">
+			</div>
+			<img src="img/event_page_price.gif" width="1150" height="355" alt="단문7.8원:장문25원:사진50원:팩스30원" data-aos="zoom-in">
+			<a href="javascript:menu_link('join');" data-aos="flip-down"><img src="img/event_page_join.png" width="720" height="270" alt="신규회원가입하기"></a>
+			<img src="img/event_page_notice.png" width="1200" height="550" alt=" 본이벤트는첫결제고객에게만적용되며1회만참여가능:첫결제이후에는사이트기본단가로전환:본이벤트결제는가상계좌,무통장결제,신용카드결제만가능:이벤트종료후에도잔여충전건수는소멸되지않음:해당이벤트로구매한문자를환불취소시사이트기본단가로계산되어환불:사이트탈퇴후재가입시이벤트참여불가:불법스팸메시지는즉시발송차단및이용정지되며잔여건수환불불가">
+		</div>
+
+		<script> 
+			AOS.init(); 
+		</script>
+	</body>
+</html> 
